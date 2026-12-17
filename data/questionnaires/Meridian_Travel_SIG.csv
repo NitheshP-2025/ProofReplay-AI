@@ -1,0 +1,9 @@
+customer_id,question,answer
+C012,Is customer data encrypted at rest?,"Yes, AES-256."
+C012,How are idle sessions terminated for administrators and SSO users?,Administrator and SSO sessions follow the same 30-minute idle expiry.
+C012,Where is customer data hosted?,Customer-selected region.
+C012,"Can you restore all customer records, including attachments and custom fields, from previous software versions?",Yes. Full restore from any supported prior version is tested quarterly.
+C012,Do you enforce MFA for staff?,"Yes, for all staff."
+C012,Describe your data export options and completeness guarantees.,Self-service export of all records and fields in CSV or JSON.
+C012,Do you enforce session timeout after inactivity? Specify the duration.,Yes. All sessions expire after 30 minutes of inactivity.
+C012,Do you hold a SOC 2 Type II report?,Yes.

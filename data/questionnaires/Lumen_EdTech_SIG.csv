@@ -1,0 +1,8 @@
+customer_id,question,answer
+C009,Where is customer data hosted?,Customer-selected region.
+C009,List your subprocessors.,Cloud hosting and email delivery providers; list available on request.
+C009,Do you enforce MFA for staff?,"Yes, for all staff."
+C009,Do you hold a SOC 2 Type II report?,Yes.
+C009,What is your backup recovery capability and how often is restore tested?,Daily backups; restores are validated against the original dataset each release.
+C009,"Can customers export all of their data, including attachments and custom fields, in a portable format?",Yes. Complete exports are available in CSV and JSON.
+C009,Do you enforce session timeout after inactivity? Specify the duration.,Yes. All sessions expire after 30 minutes of inactivity.

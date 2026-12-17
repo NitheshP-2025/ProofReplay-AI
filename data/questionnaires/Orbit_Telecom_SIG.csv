@@ -1,0 +1,9 @@
+customer_id,question,answer
+C005,How are idle sessions terminated for administrators and SSO users?,Administrator and SSO sessions follow the same 30-minute idle expiry.
+C005,"Can customers export all of their data, including attachments and custom fields, in a portable format?",Yes. Complete exports are available in CSV and JSON.
+C005,Where is customer data hosted?,Customer-selected region.
+C005,Do you enforce session timeout after inactivity? Specify the duration.,Yes. All sessions expire after 30 minutes of inactivity.
+C005,"Can you restore all customer records, including attachments and custom fields, from previous software versions?",Yes. Full restore from any supported prior version is tested quarterly.
+C005,Do you enforce MFA for staff?,"Yes, for all staff."
+C005,What is your incident notification window?,72 hours.
+C005,Is customer data encrypted at rest?,"Yes, AES-256."

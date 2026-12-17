@@ -1,0 +1,9 @@
+customer_id,question,answer
+C011,Describe your data export options and completeness guarantees.,Self-service export of all records and fields in CSV or JSON.
+C011,What is your backup recovery capability and how often is restore tested?,Daily backups; restores are validated against the original dataset each release.
+C011,Do you hold a SOC 2 Type II report?,Yes.
+C011,"Can customers export all of their data, including attachments and custom fields, in a portable format?",Yes. Complete exports are available in CSV and JSON.
+C011,Where is customer data hosted?,Customer-selected region.
+C011,How often are penetration tests performed?,Annually by an independent firm.
+C011,Is customer data encrypted at rest?,"Yes, AES-256."
+C011,How are idle sessions terminated for administrators and SSO users?,Administrator and SSO sessions follow the same 30-minute idle expiry.

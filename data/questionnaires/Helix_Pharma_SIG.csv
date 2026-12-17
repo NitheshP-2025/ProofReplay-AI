@@ -1,0 +1,9 @@
+customer_id,question,answer
+C004,Is customer data encrypted at rest?,"Yes, AES-256."
+C004,How often are penetration tests performed?,Annually by an independent firm.
+C004,"Can you restore all customer records, including attachments and custom fields, from previous software versions?",Yes. Full restore from any supported prior version is tested quarterly.
+C004,Do you enforce session timeout after inactivity? Specify the duration.,Yes. All sessions expire after 30 minutes of inactivity.
+C004,What is your backup recovery capability and how often is restore tested?,Daily backups; restores are validated against the original dataset each release.
+C004,Describe your data export options and completeness guarantees.,Self-service export of all records and fields in CSV or JSON.
+C004,List your subprocessors.,Cloud hosting and email delivery providers; list available on request.
+C004,What is your incident notification window?,72 hours.

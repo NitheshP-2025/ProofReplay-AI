@@ -1,0 +1,10 @@
+customer_id,question,answer
+C014,What is your backup recovery capability and how often is restore tested?,Daily backups; restores are validated against the original dataset each release.
+C014,Describe your data export options and completeness guarantees.,Self-service export of all records and fields in CSV or JSON.
+C014,"Can customers export all of their data, including attachments and custom fields, in a portable format?",Yes. Complete exports are available in CSV and JSON.
+C014,How are idle sessions terminated for administrators and SSO users?,Administrator and SSO sessions follow the same 30-minute idle expiry.
+C014,Is customer data encrypted at rest?,"Yes, AES-256."
+C014,Do you enforce session timeout after inactivity? Specify the duration.,Yes. All sessions expire after 30 minutes of inactivity.
+C014,Do you enforce MFA for staff?,"Yes, for all staff."
+C014,How often are penetration tests performed?,Annually by an independent firm.
+C014,What is your incident notification window?,72 hours.

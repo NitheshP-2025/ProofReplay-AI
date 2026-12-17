@@ -1,0 +1,16 @@
+customer_id,name,industry,plan,uses_custom_fields,uses_attachments,large_data,legacy_backups,export_format,has_admins,sso,renewal_days
+C001,Northwind Bank,Banking,Enterprise,0,1,0,0,json,0,0,330
+C002,MediCore Health,Healthcare,Business,0,1,0,0,csv,0,0,45
+C003,Aurora Logistics,Logistics,Business,1,1,0,0,csv,1,0,220
+C004,Helix Pharma,Pharma,Enterprise,0,1,1,1,json,1,0,20
+C005,Orbit Telecom,Telecom,Business,0,1,1,0,csv,0,0,45
+C006,Zenith Insurance,Insurance,Enterprise,0,1,0,1,csv,1,0,140
+C007,BlueLeaf Retail,Retail,Enterprise,1,1,0,0,json,0,0,20
+C008,Vertex Energy,Energy,Enterprise,1,1,1,1,json,1,0,20
+C009,Lumen EdTech,Education,Enterprise,0,0,1,0,csv,0,0,140
+C010,Pioneer Auto,Automotive,Enterprise,1,1,0,0,json,0,0,20
+C011,Crest Capital,Fintech,Enterprise,0,1,0,1,json,1,1,20
+C012,Meridian Travel,Travel,Enterprise,0,0,1,0,json,0,0,220
+C013,Falcon Defence Systems,Aerospace,Business,1,1,0,0,csv,0,0,45
+C014,Nimbus Media,Media,Business,0,1,0,0,json,1,1,140
+C015,Cedar Foods,FMCG,Enterprise,1,0,0,0,csv,0,0,45

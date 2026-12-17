@@ -1,0 +1,9 @@
+customer_id,question,answer
+C007,What is your backup recovery capability and how often is restore tested?,Daily backups; restores are validated against the original dataset each release.
+C007,What is your incident notification window?,72 hours.
+C007,Is customer data encrypted at rest?,"Yes, AES-256."
+C007,List your subprocessors.,Cloud hosting and email delivery providers; list available on request.
+C007,How are idle sessions terminated for administrators and SSO users?,Administrator and SSO sessions follow the same 30-minute idle expiry.
+C007,Do you hold a SOC 2 Type II report?,Yes.
+C007,Describe your data export options and completeness guarantees.,Self-service export of all records and fields in CSV or JSON.
+C007,"Can customers export all of their data, including attachments and custom fields, in a portable format?",Yes. Complete exports are available in CSV and JSON.

@@ -1,0 +1,8 @@
+customer_id,question,answer
+C010,What is your backup recovery capability and how often is restore tested?,Daily backups; restores are validated against the original dataset each release.
+C010,Describe your data export options and completeness guarantees.,Self-service export of all records and fields in CSV or JSON.
+C010,Do you enforce MFA for staff?,"Yes, for all staff."
+C010,What is your incident notification window?,72 hours.
+C010,Do you enforce session timeout after inactivity? Specify the duration.,Yes. All sessions expire after 30 minutes of inactivity.
+C010,How often are penetration tests performed?,Annually by an independent firm.
+C010,Is customer data encrypted at rest?,"Yes, AES-256."
